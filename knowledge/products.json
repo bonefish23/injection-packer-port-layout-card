@@ -1,0 +1,395 @@
+{
+  "_note": "Product list for the Injection Packer Layout Visualizer. v1 recommends two packers: S-10 (walls/floors) and BF-10 (overhead). Other entries are reserve for later versions. No URLs.",
+  "version": "0.6.5",
+  "packers": [
+    {
+      "code": "PK-HI-12-35",
+      "type": "hammer-in (instant) packer",
+      "diameter_in": 0.5,
+      "length_in": 3.5,
+      "install": "hammer into drilled hole; remove right after injection",
+      "materials": [
+        "polyurethane",
+        "acrylate"
+      ],
+      "max_psi": 3000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-HI-12-50",
+      "type": "hammer-in (instant) packer",
+      "diameter_in": 0.5,
+      "length_in": 5.0,
+      "install": "hammer into drilled hole; remove right after injection",
+      "materials": [
+        "polyurethane",
+        "acrylate"
+      ],
+      "max_psi": 3000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-M-12-36",
+      "type": "mechanical packer",
+      "diameter_in": 0.5,
+      "length_in": 3.6,
+      "install": "insert and tighten so rubber sleeve expands",
+      "materials": [
+        "polyurethane",
+        "epoxy"
+      ],
+      "max_psi": 6000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-M-12-43",
+      "type": "mechanical packer",
+      "diameter_in": 0.5,
+      "length_in": 4.3,
+      "install": "insert and tighten",
+      "materials": [
+        "polyurethane",
+        "epoxy"
+      ],
+      "max_psi": 6000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-M-12-55",
+      "type": "mechanical packer",
+      "diameter_in": 0.5,
+      "length_in": 5.5,
+      "install": "insert and tighten; use for old or weak concrete",
+      "materials": [
+        "polyurethane",
+        "epoxy"
+      ],
+      "max_psi": 6000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-M-10-31",
+      "type": "mechanical packer",
+      "diameter_in": 0.375,
+      "length_in": 3.1,
+      "install": "insert and tighten; thin members",
+      "materials": [
+        "polyurethane",
+        "epoxy"
+      ],
+      "max_psi": 6000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-M-10-40",
+      "type": "mechanical packer",
+      "diameter_in": 0.375,
+      "length_in": 4.0,
+      "install": "insert and tighten",
+      "materials": [
+        "polyurethane",
+        "epoxy"
+      ],
+      "max_psi": 6000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-M-10-40S",
+      "type": "mechanical packer, single rubber sleeve",
+      "diameter_in": 0.375,
+      "length_in": 4.0,
+      "install": "insert and tighten",
+      "materials": [
+        "polyurethane",
+        "epoxy",
+        "acrylate"
+      ],
+      "max_psi": 6000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-S-18",
+      "type": "surface packer (no drilling)",
+      "base_diameter_in": 1.8,
+      "fitting": "zerk / M6",
+      "install": "nail through packer into crack, bond with epoxy paste",
+      "materials": [
+        "epoxy"
+      ],
+      "max_psi": 1000,
+      "image": null,
+      "image_status": "no image yet"
+    },
+    {
+      "code": "PK-HI-16-40",
+      "type": "hammer-in plastic packer, large bore, button head",
+      "diameter_in": 0.625,
+      "length_in": 4.0,
+      "install": "hammer or screw into drilled hole",
+      "materials": [
+        "acrylate",
+        "polyurethane"
+      ],
+      "use": "curtain injection, high-volume",
+      "max_psi": 1000,
+      "image": null,
+      "image_status": "no image yet"
+    }
+  ],
+  "materials": [
+    {
+      "code": "PU-1C",
+      "type": "single-component water-reactive polyurethane (hydrophobic by default; hydrophilic only for cracks that stay wet)",
+      "use": "damp areas, seepage, slow drips",
+      "expands": true,
+      "status": "generic type, third-party supply"
+    },
+    {
+      "code": "PU-2C",
+      "type": "two-component / catalyzed fast polyurethane",
+      "use": "running or gushing water; catalyst ratio sets reaction speed",
+      "expands": true,
+      "status": "generic type, third-party supply"
+    },
+    {
+      "code": "EP-LV",
+      "type": "low-viscosity two-component epoxy injection resin",
+      "use": "structural crack repair, dry or damp cracks; does not expand, slow cure, can wash out under running water",
+      "expands": false,
+      "status": "generic type, third-party supply"
+    },
+    {
+      "code": "AC-GEL",
+      "type": "two-component acrylate gel",
+      "use": "leak sealing, waterproofing, curtain injection; not UV resistant; keep moist",
+      "expands": false,
+      "status": "generic type, third-party supply"
+    },
+    {
+      "code": "EP-PASTE",
+      "type": "epoxy paste for surface sealing and surface packers",
+      "status": "generic type, third-party supply (not included with packers)"
+    },
+    {
+      "code": "HC-PATCH",
+      "type": "fast-setting hydraulic cement for closing packer holes",
+      "status": "generic, buy locally"
+    }
+  ],
+  "pumps": [
+    {
+      "code": "PMP-1C",
+      "type": "single-component injection pump (drill driven)",
+      "materials": [
+        "polyurethane"
+      ],
+      "max_out_psi": 15000
+    },
+    {
+      "code": "PMP-2C-11",
+      "type": "two-component 1:1 injection pump",
+      "materials": [
+        "epoxy",
+        "polyurethane"
+      ],
+      "max_out_psi": 15000
+    },
+    {
+      "code": "PMP-2C-21",
+      "type": "two-component 2:1 injection pump",
+      "materials": [
+        "epoxy",
+        "polyurethane"
+      ],
+      "max_out_psi": 15000
+    },
+    {
+      "code": "PMP-2C-ADJ",
+      "type": "ratio-adjustable two-component pump (1:1 to 5:1)",
+      "materials": [
+        "epoxy",
+        "polyurethane"
+      ],
+      "max_out_psi": 15000
+    },
+    {
+      "code": "PMP-AC",
+      "type": "two-component acrylate gel pump",
+      "materials": [
+        "acrylate"
+      ],
+      "max_out_psi": 15000
+    }
+  ],
+  "pressure_rules_psi": {
+    "surface_packer_or_special_max": 1000,
+    "normal_range": [
+      3000,
+      6000
+    ],
+    "prepare_to_stop_at": 7000,
+    "hole_full_sign": "resin seeps out of the concrete around the hole (or out of the next packer): move to the next packer",
+    "safety": "high-pressure work, trained professionals only; watch hose and fittings (a burst hose can cause serious injury or death); resin in the eyes or injected through the skin is a medical emergency"
+  },
+  "layout_rules": {
+    "packer_spacing_in": 6,
+    "spacing_measured": "along the crack or joint; zigzag neighbours alternate sides 4 in off the crack, so their straight distance is about 10 in and same-side packers are 12 in apart",
+    "drill_angle_deg": 45,
+    "offset": "d/2",
+    "default_thickness_in": 8,
+    "curtain_grid_in": 16,
+    "curtain_first_row_above_floor_in": 2,
+    "curtain_gal_per_sqft": [
+      1.0,
+      1.2
+    ],
+    "card_size_mm": 152.4,
+    "offset_from_crack_in": 4,
+    "offset_in_cards": 0.67,
+    "spacing_in_cards": 1,
+    "numbering": "from lowest point = injection order",
+    "overhead_spacing_in": {
+      "default": 10,
+      "fine_crack_le_0_3mm": 8,
+      "wide_crack_ge_1mm_or_heavy_leak": 12
+    },
+    "overhead_spacing_cards": {
+      "default": 1.7,
+      "fine": 1.3,
+      "wide": 2
+    },
+    "wall_floor_joint": "single row on wall, 4 in (2/3 card) above floor, 6 in (1 card) spacing",
+    "surface_packer_m6": "floor cracks and fine (<= 0.3 mm) dry or damp cracks: M6 centered on the crack, single row, 6 in (1 card) apart, crack sealed with epoxy paste between packers, max 1000 psi; seeping, dripping or running water -> drilled S-10 instead",
+    "card_size_in": 6,
+    "packer_count": {
+      "range_in": {
+        "wall_wall_base_m6": [
+          4.8,
+          7.2
+        ],
+        "overhead": [
+          8,
+          12
+        ]
+      },
+      "steps": [
+        "gaps = ceil(length / S), packers = gaps + 1, spread evenly end to end (spacing = length / gaps <= S; last packer at the end, never beyond)",
+        "if spacing < range minimum: use gaps - 1 only if that spacing <= range maximum",
+        "short line (length <= range maximum): 2 packers, one at each end",
+        "if no count fits the range (short lines only): keep ceil(length / S)",
+        "the result is final; the self-check compares the drawing with it and never recounts"
+      ],
+      "examples": [
+        "60 in, S 6 -> 10 gaps, 11 packers, 6.0 in",
+        "61 in overhead, S 10 -> 7 gaps, 8 packers, 8.7 in",
+        "28 in overhead, S 12 -> 3 gaps, 4 packers, 9.33 in",
+        "5 in wall crack -> 2 packers at the ends"
+      ]
+    }
+  },
+  "recommended_v1": [
+    {
+      "code": "S-10",
+      "display_name": "Adoration S-10 Zerk Injection Packer",
+      "brand": "Adoration",
+      "type": "instant hammer-in packer",
+      "diameter_in": 0.5,
+      "length_in": 3.42,
+      "drill_bit_in": 0.5,
+      "use": [
+        "wall",
+        "wall base",
+        "any crack that is seeping or has running water (also fine cracks and floor cracks)",
+        "rising damp: single wall-base row, acrylate gel barrier"
+      ],
+      "install": "drill 1/2 in hole; hammer in until the recessed groove on the steel shaft is exactly at the hole mouth (half the steel shaft inside); inject; knock off at the groove (check valve allows removal before full cure; stop pumping and release pressure first)",
+      "working_psi": [
+        3000,
+        6000
+      ],
+      "looks_like": "installed: only about 1.1 in (28 mm) of bright silver steel shows: visible recessed groove (steel thinner there, a narrow dark line; never a raised ring, washer or flange) flush with the hole mouth, hex body about 7/8 in, short neck, small domed grease-nipple tip; round lower shaft and black ribbed rubber sleeve are inside the hole",
+      "image": "reference/products/s-10-product.jpg",
+      "images_more": [
+        "reference/products/s-10-installed.jpg",
+        "reference/products/s-10-wall-base-row-site.jpg"
+      ]
+    },
+    {
+      "code": "BF-10",
+      "display_name": "Adoration BF-10 Button Head Injection Packer",
+      "brand": "Adoration",
+      "type": "button head packer",
+      "diameter_in": 0.375,
+      "length_in": 4.7,
+      "drill_bit_in": 0.375,
+      "use": [
+        "ceiling",
+        "slab underside",
+        "beam",
+        "overhead"
+      ],
+      "install": "insert and tighten; button head coupler locks on so one worker can inject hands-free",
+      "working_psi": [
+        3000,
+        6000
+      ],
+      "looks_like": "installed overhead: slim silver shaft about 1.5 in hanging down, flat round button head about 5/8 in across; sleeve inside the hole",
+      "image": "reference/products/bf-10-product-as-installed.jpg",
+      "overhead_preference": "For overhead work, the BF-10 Button Head Injection Packer is the first choice. Compared with the M6 surface packer, which must be bonded in place, the BF-10's locking coupler means no one has to keep holding the coupler, which makes overhead injection easier. M6 is an optional bonded-surface method and is not this project's first choice overhead."
+    },
+    {
+      "code": "M6",
+      "display_name": "Adoration M6 Surface Packer",
+      "brand": "Adoration",
+      "sku": "ACST-M6-SP",
+      "type": "surface packer (no drilling), M6/M8 grease nipple",
+      "use": [
+        "floor crack (slabs, hangars, warehouses, garages)",
+        "fine crack <= 0.3 mm on walls",
+        "where drilling is not possible or not allowed"
+      ],
+      "not_for": [
+        "seeping, dripping or running water (epoxy paste does not bond to a wet surface; use drilled S-10)"
+      ],
+      "install": "clean and dry the surface; bond the base plate centered on the crack with epoxy paste (adhesive not included); seal the crack between packers with epoxy paste, leaving each packer's center hole open; inject after the paste cures",
+      "spacing_in": 6,
+      "base_plate_in": [
+        1.8,
+        1.5
+      ],
+      "spacing_cards": 1,
+      "position": "centered on the crack line, single row (no zigzag)",
+      "materials": [
+        "epoxy",
+        "polyurethane (low pressure)"
+      ],
+      "max_psi": 1000,
+      "removal": "after cure, knock or grind off packers and paste flush",
+      "looks_like": "black flat base plate (rectangle with rounded corners, 1.8 x 1.5 in, with small holes; long side along the crack) glued flat on the surface, short black cylindrical body standing up, silver grease nipple on top; a grey epoxy paste band covers the crack between packers",
+      "image": "reference/products/m6-surface-packer.jpg",
+      "overhead_note": "Optional bonded-surface method; not this project's first choice overhead (BF-10 is)."
+    }
+  ],
+  "hole_fill": "cement (fast-setting hydraulic cement)",
+  "material_rules": {
+    "choose_by": "where the water comes from; give one main choice",
+    "leaking_crack": "PU to stop water (no structural strength)",
+    "pu_hydrophobic": "default; high expansion, low shrinkage, stable through wet/dry cycles; more accelerator for fast flow",
+    "pu_hydrophilic": "only for cracks that stay wet all the time; shrinks if it dries out",
+    "no_distinct_crack": "acrylate gel (damp area, honeycombing, many small leaks, soil behind wall, rising damp)",
+    "leaking_crack_in_wet_area": "PU in the crack first, then acrylate gel",
+    "dry_structural_crack": "epoxy; if it also leaks, PU first and an engineer decides the structural repair",
+    "data_sheets": "mix ratio, accelerator, gel time, pot life, pressure limits and cleaning follow the supplier's TDS; read TDS and SDS before use; TDS/SDS win over this project"
+  },
+  "disclaimer": "Reference only: this AI layout and plan are not an engineering design or a guarantee. Check them on site before work. Read the material supplier's TDS (technical data sheet) and SDS (safety data sheet) before use and follow them; where they differ from this plan, the TDS and SDS apply. Injection work is for trained professionals.",
+  "materials_supply": "Adoration does not supply injection materials (as of 2026-12-06). These entries are generic material types for the AI to choose from; the user buys them from a resin supplier and follows that supplier's TDS and SDS. Never call a resin an Adoration product.",
+  "_note_images": "Image paths are relative to the repository root. Packers without a photo in the repository have image null and image_status 'no image yet'."
+}
