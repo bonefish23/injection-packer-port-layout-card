@@ -1,0 +1,17 @@
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Test images: composites built from third-party or unconfirmed-source photos.
+# Keep scripts and RESULTS.md only.
+tests/**/*.jpg
+tests/**/*.jpeg
+tests/**/*.png
+tests/**/*.webp
+
+# Generator scratch files
+card/output/*.html
+
+# Local handoff packages (not part of the repo)
+_handoff/
