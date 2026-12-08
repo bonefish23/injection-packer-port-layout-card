@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.6.6 (2026-12-08)
+- **Step 2 material lines now match step 5** in `full-chat-prompt.md` and `gpt/instructions.md`: damp and seeping cracks get hydrophobic PU (hydrophilic only if the crack is always wet), running water gets hydrophobic PU with more accelerator. The old "single-component / two-component or catalyzed PU" wording is gone.
+- **Ask the resin supplier:** all three prompts now tell the user to give their resin supplier the condition label, crack width and water flow, and ask which exact product and accelerator dose fit the job. The supplier's answer and TDS decide.
+- `knowledge/products.json`: PU-2C now reads "hydrophobic PU with more accelerator" (code kept), and both PU entries say to ask the resin supplier.
+
 ## v0.6.5 (2026-12-06)
 - **Material choice by where the water comes from** (R21): a distinct leaking crack gets PU to stop the water. Hydrophobic PU is the default (high expansion, low shrinkage, stable through wet and dry cycles). Hydrophilic PU is only for cracks that stay wet all the time, because it shrinks when it dries. With no distinct crack (damp area, honeycombing, many small leaks, soil behind the wall, rising damp), use acrylate gel. A leaking crack inside a wet area gets PU first, then acrylate gel. A dry structural crack gets epoxy. PU stops water but adds no strength. The AI gives one main choice, not a list.
 - **TDS / SDS first** (R22): mix ratio, accelerator, gel time, pot life, pressure limits, cleaning and overnight parking follow the supplier's TDS, and the user must read the TDS and SDS before use. Added to the prompts, the pump tips page, PDF page 1, the READMEs and `products.json`.

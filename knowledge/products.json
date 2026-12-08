@@ -1,6 +1,6 @@
 {
   "_note": "Product list for the Injection Packer Layout Visualizer. v1 recommends two packers: S-10 (walls/floors) and BF-10 (overhead). Other entries are reserve for later versions. No URLs.",
-  "version": "0.6.5",
+  "version": "0.6.6",
   "packers": [
     {
       "code": "PK-HI-12-35",
@@ -148,14 +148,14 @@
     {
       "code": "PU-1C",
       "type": "single-component water-reactive polyurethane (hydrophobic by default; hydrophilic only for cracks that stay wet)",
-      "use": "damp areas, seepage, slow drips",
+      "use": "damp cracks, seepage, slow drips; ask the resin supplier which exact product fits",
       "expands": true,
       "status": "generic type, third-party supply"
     },
     {
       "code": "PU-2C",
-      "type": "two-component / catalyzed fast polyurethane",
-      "use": "running or gushing water; catalyst ratio sets reaction speed",
+      "type": "hydrophobic water-reactive polyurethane with more accelerator (fast reaction)",
+      "use": "running or gushing water; the accelerator dose sets the reaction speed: ask the resin supplier and follow its TDS",
       "expands": true,
       "status": "generic type, third-party supply"
     },

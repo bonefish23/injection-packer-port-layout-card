@@ -76,7 +76,7 @@ python3 card/generate_card.py
 If the prompt text no longer fits on the card, the script stops and prints an error.
 
 ## Status
-v0.6.5, pre-release.
+v0.6.6, pre-release.
 - The layout logic has been checked with synthetic card composites (see `tests/`).
 - Three end-to-end tests in ChatGPT with the 6 in card (wall base): spacing, row height and no packers on the damp patch are now right. The S-10 angle (45°, head up) and the recessed groove were fixed in v0.6.2–v0.6.3; a retest is pending.
 - The 6 in card has been print-tested.
